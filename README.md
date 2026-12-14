@@ -30,5 +30,5 @@ Once installed, building and flashing the bitstream to the board is straightforw
 
 ```bash
 uv run hello-amaranth
-sudo openFPGALoader -b tangnano9k build/top.fs
+quartus_pgm -c "USB-Blaster [1-2]" -m jtag -o "p;build/top.sof"
 ```
